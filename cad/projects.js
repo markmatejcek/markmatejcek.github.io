@@ -135,7 +135,7 @@ window.PROJECTS = [
     title: "Three-Jaw Puller",
     tagline: "A three-jaw puller: turning the forcing screw draws the linked jaws in to pull a bearing or gear off a shaft.",
     category: "Mechanism",
-    credit: "Modeled by me following [the Fusion 360 Mastery YouTube series? Or your own design?].",
+    credit: "Modeled by me following a video tutorial: [tutorial name and link].",
     hero: "hero.jpg",
     heroAlt: "Rendered three-jaw puller with forcing screw and T-handle",
     viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cfc686db83cf033755?mode=embed",
