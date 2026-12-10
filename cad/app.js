@@ -1,0 +1,117 @@
+// Renders the projects listed in projects.js. You should not need to edit this file.
+(function () {
+  var list = document.getElementById("project-list");
+  var preview = /[?&]preview\b/.test(location.search);
+  var projects = (window.PROJECTS || []).filter(function (p) { return p.show || preview; });
+
+  if (preview) document.getElementById("preview-banner").hidden = false;
+
+  if (!projects.length) {
+    list.appendChild(el("p", { className: "empty" }, "New Fusion projects are on the way. Check back soon."));
+    return;
+  }
+
+  projects.forEach(function (p) { list.appendChild(card(p)); });
+
+  function card(p) {
+    var folder = (p.folder || "").replace(/\/$/, "") + "/";
+    var src = function (file) { return /^https?:\/\//.test(file) ? file : folder + file; };
+
+    var art = el("article", { className: "project" });
+
+    var hero = el("img", {
+      className: "heroimg",
+      src: p.hero ? src(p.hero) : "images/placeholder.svg",
+      alt: p.heroAlt || p.title || "Project render",
+      loading: "lazy"
+    });
+    hero.onerror = function () { hero.onerror = null; hero.src = "images/placeholder.svg"; };
+    art.appendChild(hero);
+
+    var body = el("div", { className: "body" });
+    if (p.category) body.appendChild(el("span", { className: "cat" }, p.category));
+    body.appendChild(el("h3", {}, p.title || "Untitled project"));
+    if (p.tagline) body.appendChild(el("p", { className: "tagline" }, p.tagline));
+
+    if (p.customerValue) {
+      var v = el("div", { className: "value" });
+      v.appendChild(el("b", {}, "What this shows a customer"));
+      v.appendChild(document.createTextNode(p.customerValue));
+      body.appendChild(v);
+    }
+
+    var g = el("div", { className: "grid2" });
+    g.appendChild(block("The problem", p.problem));
+    g.appendChild(block("My approach", p.approach));
+    body.appendChild(g);
+
+    if (p.tools && p.tools.length) {
+      body.appendChild(el("h4", { style: "margin-top:12px" }, "Fusion tools used"));
+      var ul = el("ul", { className: "chips" });
+      p.tools.forEach(function (t) { ul.appendChild(el("li", {}, t)); });
+      body.appendChild(ul);
+    }
+
+    // Live 3D viewer: loads only when clicked, so the page stays fast.
+    if (p.viewer && /^https:\/\//.test(p.viewer)) {
+      var m = el("div", { className: "media" });
+      m.appendChild(el("h4", {}, "Live 3D model"));
+      var box = el("div", { className: "viewer-box" });
+      var btn = el("button", { className: "btn primary", type: "button" }, "Open interactive 3D model");
+      btn.onclick = function () {
+        box.innerHTML = "";
+        box.appendChild(el("iframe", {
+          src: p.viewer,
+          title: (p.title || "Project") + " 3D model",
+          allowFullscreen: true,
+          allow: "fullscreen"
+        }));
+      };
+      box.appendChild(btn);
+      m.appendChild(box);
+      body.appendChild(m);
+    }
+
+    // Turntable and drawings
+    var extras = [];
+    if (p.turntable) extras.push({ file: p.turntable, label: "Turntable" });
+    (p.drawings || []).forEach(function (d, i) { extras.push({ file: d, label: "Drawing " + (i + 1) }); });
+    if (extras.length) {
+      var m2 = el("div", { className: "media" });
+      m2.appendChild(el("h4", {}, "Turntable & drawings"));
+      var gal = el("div", { className: "gallery" });
+      extras.forEach(function (x) {
+        var url = src(x.file);
+        var a = el("a", { href: url, target: "_blank", rel: "noopener", title: x.label });
+        if (/\.(mp4|webm)$/i.test(x.file)) {
+          a.appendChild(el("video", { src: url, autoplay: true, muted: true, loop: true, playsInline: true }));
+        } else {
+          a.appendChild(el("img", { src: url, alt: (p.title || "") + " " + x.label, loading: "lazy" }));
+        }
+        gal.appendChild(a);
+      });
+      m2.appendChild(gal);
+      body.appendChild(m2);
+    }
+
+    art.appendChild(body);
+    return art;
+  }
+
+  function block(label, text) {
+    var d = el("div");
+    d.appendChild(el("h4", {}, label));
+    if (text) String(text).split(/\n\s*\n/).forEach(function (para) { d.appendChild(el("p", {}, para)); });
+    return d;
+  }
+
+  function el(tag, props, text) {
+    var n = document.createElement(tag);
+    for (var k in props || {}) {
+      if (k === "style") n.setAttribute("style", props[k]);
+      else n[k] = props[k];
+    }
+    if (text != null) n.textContent = text;
+    return n;
+  }
+})();

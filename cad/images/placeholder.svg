@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Render placeholder">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#d3d9e6" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="#eef1f7"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <g fill="none" stroke="#1f2f60" stroke-width="6" stroke-linejoin="round" opacity="0.55">
+    <path d="M800 330 L980 430 L980 630 L800 730 L620 630 L620 430 Z"/>
+    <path d="M620 430 L800 530 L980 430 M800 530 L800 730"/>
+  </g>
+  <text x="800" y="830" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" fill="#5b6475">Add hero.jpg to this project's folder</text>
+</svg>
