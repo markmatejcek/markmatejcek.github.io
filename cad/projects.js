@@ -14,93 +14,100 @@
   - Full step-by-step instructions are in README.md at the top of the repo.
 */
 
+
+/*
+  DRAFTS: anything in [square brackets] is a question for you. Replace it
+  (and remove the brackets), and correct anything that doesn't match what you did.
+*/
+
 window.PROJECTS = [
   {
     show: false,
-    folder: "projects/project-1",          // where this project's images live
-
-    title: "Project title",                 // e.g. "Adjustable Phone Stand"
-    tagline: "One sentence on what it is.", // shown under the title
-    category: "Mechanical assembly",        // short tag: Part, Assembly, Surface / T-Spline, Sheet metal...
-
-    hero: "hero.jpg",                       // REQUIRED: best render, landscape, about 1600 x 1000
-    heroAlt: "Rendered view of the project",
-
-    viewer: "",                             // OPTIONAL: Fusion public share EMBED url (see README)
-    turntable: "",                          // OPTIONAL: turntable.gif or turntable.mp4 in the folder
-    drawings: [],                           // OPTIONAL: e.g. ["drawing-1.png", "drawing-2.png"]
-
-    problem:  "What were you designing, and why? What constraints did it have?",
-    approach: "How did you build it in Fusion? Sketch strategy, parameters, how you set up components and joints.",
-    tools:    ["Parametric sketching", "Extrude", "Fillet", "Joints"],
-    customerValue: "One line on what this shows a customer, e.g. how parametric design cuts the cost of design changes."
+    folder: "projects/project-1",
+    title: "Precision Cutter",
+    tagline: "A benchtop cut-off saw driven by a ball screw on linear rails, built as a full assembly with drawings.",
+    category: "Mechanical assembly",
+    credit: "Modeled by me as the final project of the Udemy course Fusion: Start To Finish (2026 Edition).",
+    hero: "hero.jpg",
+    heroAlt: "Rendered precision cutter assembly with diamond cut-off wheel, motor and linear rail",
+    viewer: "",
+    turntable: "",
+    drawings: ["drawing-1.png"],
+    problem:  "Build a precision cutting machine that moves a diamond cut-off wheel smoothly and accurately across a workpiece. Like most real machines, it is mostly purchased parts: a ball screw, bearing supports, a linear rail, a motor and standard fasteners, combined with custom frame parts.",
+    approach: "I modeled the custom frame and brackets, then brought in supplier models for the SFU1605 ball screw, BK-12 and BF-12 end supports, the SBR16 rail, leveling mounts and McMaster-Carr fasteners. I assembled them with joints so the carriage travels along the rail, then produced an assembly drawing of the finished machine.\n\n[Add one detail you're proud of, or one thing that was hard and how you solved it.]",
+    tools:    ["Components & joints", "Supplier / McMaster-Carr parts", "Ball screw & linear rail assembly", "Drawing workspace", "Render workspace"],
+    customerValue: "Real products are mostly purchased parts. Fusion brings supplier models, custom parts and drawings into one assembly, so a team designs around real off-the-shelf components."
   },
 
   {
     show: false,
     folder: "projects/project-2",
-    title: "Project title",
-    tagline: "One sentence on what it is.",
-    category: "Surface / T-Spline",
+    title: "V8 Engine",
+    tagline: "A multi-part V8 engine assembly with moving internals, drawings and animation.",
+    category: "Complex assembly",
+    credit: "Modeled by me following [course or YouTube channel name].",
     hero: "hero.jpg",
-    heroAlt: "Rendered view of the project",
+    heroAlt: "Rendered V8 engine assembly",
     viewer: "",
-    turntable: "",
+    turntable: "turntable.mp4",
     drawings: [],
-    problem:  "What were you designing, and why?",
-    approach: "How did you build it in Fusion?",
-    tools:    ["Form (T-Spline) workspace", "Loft", "Sweep"],
-    customerValue: "One line on what this shows a customer."
+    problem:  "An engine is one of the hardest things to model: dozens of parts have to fit together and move in time with each other, from the crankshaft and pistons to the heads and covers.",
+    approach: "I built the engine part by part and organized it into components, then connected the moving parts with joints so the crankshaft drives the pistons. The project also has animation and drawing files for presenting and documenting the design.\n\n[Correct or add detail: how many parts, which pieces you found hardest, what the animation shows.]",
+    tools:    ["Components & joints", "Motion links", "Animation workspace", "Drawing workspace", "Render workspace"],
+    customerValue: "Joints and motion show how parts move together on screen, so a team finds collisions and fit problems before paying for a prototype."
   },
 
   {
     show: false,
     folder: "projects/project-3",
-    title: "Project title",
-    tagline: "One sentence on what it is.",
-    category: "Assembly",
+    title: "Sunscreen Bottle, Two Ways",
+    tagline: "The same consumer product modeled twice: once with solid modeling, once with surfaces.",
+    category: "Surface vs. solid",
+    credit: "Modeled by me following [course name].",
     hero: "hero.jpg",
-    heroAlt: "Rendered view of the project",
+    heroAlt: "Two renders of the sunscreen bottle side by side, solid version and surface version",
     viewer: "",
     turntable: "",
     drawings: [],
-    problem:  "What were you designing, and why?",
-    approach: "How did you build it in Fusion?",
-    tools:    ["Components", "As-built joints", "Motion study"],
-    customerValue: "One line on what this shows a customer."
+    problem:  "Consumer products like bottles have flowing shapes, grip features and tight curves that are hard to get right with simple extrudes. I wanted to understand when solid modeling is enough and when surfacing is the better tool.",
+    approach: "I modeled the bottle first with solid modeling tools, then rebuilt it using surface modeling, and compared the two results: how much control each gave me over the shape, and how easy each was to change.\n\n[Add what you found: which method was faster, which gave the better shape.]",
+    tools:    ["Solid modeling", "Surface modeling (loft, patch, trim, stitch)", "Thicken", "Render workspace"],
+    customerValue: "Fusion covers both mechanical and styled consumer products, and knowing when to use solids or surfaces is how teams get to a good shape faster."
   },
 
   {
     show: false,
     folder: "projects/project-4",
-    title: "Project title",
-    tagline: "One sentence on what it is.",
-    category: "Part design",
+    title: "Robotic Gripper",
+    tagline: "A mechanical gripper whose linked jaws open and close together.",
+    category: "Mechanism",
+    credit: "Modeled by me following the Fusion 360 Mastery YouTube series.",
     hero: "hero.jpg",
-    heroAlt: "Rendered view of the project",
+    heroAlt: "Rendered robotic gripper with its jaws open",
     viewer: "",
-    turntable: "",
+    turntable: "turntable.mp4",
     drawings: [],
-    problem:  "What were you designing, and why?",
-    approach: "How did you build it in Fusion?",
-    tools:    ["User parameters", "Revolve", "Pattern"],
-    customerValue: "One line on what this shows a customer."
+    problem:  "A gripper only works if its linkages move exactly as intended: both jaws have to close together and stay aligned.",
+    approach: "I modeled each link and jaw as its own component, connected them with joints so one input drives the whole mechanism, and checked the motion through its full range.\n\n[Add detail: how the gripper is driven, any rendering you did.]",
+    tools:    ["Components", "Revolute & slider joints", "Motion links", "Render workspace"],
+    customerValue: "A team can test how a mechanism moves digitally before building it, which saves prototype cycles."
   },
 
   {
     show: false,
     folder: "projects/project-5",
-    title: "Project title",
-    tagline: "One sentence on what it is.",
-    category: "Drawing / Documentation",
+    title: "Miter Saw Stand",
+    tagline: "A folding miter saw stand with sliding extension arms, workpiece supports and stops.",
+    category: "Product assembly",
+    credit: "I did not design this stand. I modeled it from step-by-step instructions in [course or source name] to practice assembly modeling.",
     hero: "hero.jpg",
-    heroAlt: "Rendered view of the project",
+    heroAlt: "Rendered miter saw stand with extension arms",
     viewer: "",
     turntable: "",
     drawings: [],
-    problem:  "What were you designing, and why?",
-    approach: "How did you build it in Fusion?",
-    tools:    ["Drawing workspace", "Render workspace"],
-    customerValue: "One line on what this shows a customer."
+    problem:  "A miter saw stand has to support long workpieces, adjust to different lengths, and fold for transport, which means many sliding and pivoting parts in one product.",
+    approach: "I built the stand as a set of sub-assemblies (the main stand, the slider arm, the roller pin, the workpiece support and the work stop) and brought them together into the full product, using joints for the parts that slide and pivot.\n\n[Add what you learned from building it.]",
+    tools:    ["Sub-assemblies", "Components & joints", "Slider joints", "Render workspace"],
+    customerValue: "Breaking a product into sub-assemblies is how real teams split up work and reuse designs, and Fusion keeps those pieces linked in one place."
   }
 ];
