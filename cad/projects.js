@@ -52,9 +52,9 @@ window.PROJECTS = [
     turntable: "turntable.mp4",
     drawings: [],
     problem:  "An engine is one of the hardest things to model: dozens of parts have to fit together and move in time with each other, from the crankshaft and pistons to the heads and covers.",
-    approach: "I built the engine part by part and organized it into components, then connected the moving parts with joints so the crankshaft drives the pistons. The project also has animation and drawing files for presenting and documenting the design.\n\n[Correct or add detail: how many parts, which pieces you found hardest, what the animation shows.]",
+    approach: "I built the engine part by part and organized it into components, then connected the moving parts with joints so the crankshaft drives the pistons. The project also has animation and drawing files for presenting and documenting the design.\n\nThe hardest part was getting the engine to move: conflicting joints locked the mechanism, and troubleshooting them one by one taught me how Fusion's joints really work together.",
     tools:    ["Components & joints", "Motion links", "Animation workspace", "Drawing workspace", "Render workspace"],
-    customerValue: "Joints and motion show how parts move together on screen, so a team finds collisions and fit problems before paying for a prototype."
+    customerValue: "Joints and motion show how parts move together on screen, so a team finds conflicts and fit problems in the software, the way I did, before paying for a prototype."
   },
 
   {
