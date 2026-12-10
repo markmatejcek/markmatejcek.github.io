@@ -109,5 +109,23 @@ window.PROJECTS = [
     approach: "I built the stand as a set of sub-assemblies (the main stand, the slider arm, the roller pin, the workpiece support and the work stop) and brought them together into the full product, using joints for the parts that slide and pivot.\n\n[Add what you learned from building it.]",
     tools:    ["Sub-assemblies", "Components & joints", "Slider joints", "Render workspace"],
     customerValue: "Breaking a product into sub-assemblies is how real teams split up work and reuse designs, and Fusion keeps those pieces linked in one place."
+  },
+
+  {
+    show: false,
+    folder: "projects/project-6",
+    title: "Universal Joint",
+    tagline: "A universal joint that transmits rotation between two shafts set at an angle.",
+    category: "Mechanism",
+    credit: "[My own design, or built following a course? Say which.]",
+    hero: "hero.jpg",
+    heroAlt: "Rendered universal joint",
+    viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf797966c5c00a54be?mode=embed",
+    turntable: "",
+    drawings: [],
+    problem:  "[What were you designing, and why?]",
+    approach: "[How did you build it in Fusion?]",
+    tools:    ["Components", "Joints"],
+    customerValue: "[One line on what this shows a customer.]"
   }
 ];
