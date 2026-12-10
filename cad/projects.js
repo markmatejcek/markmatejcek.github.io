@@ -127,5 +127,23 @@ window.PROJECTS = [
     approach: "[How did you build it in Fusion?]",
     tools:    ["Components", "Joints"],
     customerValue: "[One line on what this shows a customer.]"
+  },
+
+  {
+    show: false,
+    folder: "projects/project-7",
+    title: "Three-Jaw Puller",
+    tagline: "A three-jaw puller: turning the forcing screw draws the linked jaws in to pull a bearing or gear off a shaft.",
+    category: "Mechanism",
+    credit: "Modeled by me following [the Fusion 360 Mastery YouTube series? Or your own design?].",
+    hero: "hero.jpg",
+    heroAlt: "Rendered three-jaw puller with forcing screw and T-handle",
+    viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cfc686db83cf033755?mode=embed",
+    turntable: "",
+    drawings: [],
+    problem:  "A puller has to grip a part from three sides at once and pull it straight off a shaft, so the jaws, links and forcing screw all have to move together.",
+    approach: "I modeled the forcing screw, T-handle, center body, links and three jaws as separate components and connected them with joints, so the whole tool moves as one mechanism.\n\n[Add what was hard or what you're proud of.]",
+    tools:    ["Components", "Revolute joints", "Threads", "Motion links"],
+    customerValue: "A tool like this has to work the first time it's built. Simulating the motion in Fusion shows the mechanism works before any metal is cut."
   }
 ];
