@@ -120,7 +120,7 @@ window.PROJECTS = [
     credit: "[My own design, or built following a course? Say which.]",
     hero: "hero.jpg",
     heroAlt: "Rendered universal joint",
-    viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf797966c5c00a54be?mode=embed",
+    viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf551e0a765d564cc8?mode=embed",
     turntable: "",
     drawings: [],
     problem:  "[What were you designing, and why?]",
