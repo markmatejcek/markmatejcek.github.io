@@ -32,6 +32,7 @@
     if (p.category) body.appendChild(el("span", { className: "cat" }, p.category));
     body.appendChild(el("h3", {}, p.title || "Untitled project"));
     if (p.tagline) body.appendChild(el("p", { className: "tagline" }, p.tagline));
+    if (p.credit) body.appendChild(el("p", { className: "credit" }, p.credit));
 
     if (p.customerValue) {
       var v = el("div", { className: "value" });
@@ -83,11 +84,12 @@
       extras.forEach(function (x) {
         var url = src(x.file);
         var a = el("a", { href: url, target: "_blank", rel: "noopener", title: x.label });
-        if (/\.(mp4|webm)$/i.test(x.file)) {
-          a.appendChild(el("video", { src: url, autoplay: true, muted: true, loop: true, playsInline: true }));
-        } else {
-          a.appendChild(el("img", { src: url, alt: (p.title || "") + " " + x.label, loading: "lazy" }));
-        }
+        var media = /\.(mp4|webm)$/i.test(x.file)
+          ? el("video", { src: url, autoplay: true, muted: true, loop: true, playsInline: true })
+          : el("img", { src: url, alt: (p.title || "") + " " + x.label, loading: "lazy" });
+        // Hide a file that hasn't been uploaded yet, and the heading if nothing is left
+        media.onerror = function () { a.remove(); if (!gal.children.length) m2.remove(); };
+        a.appendChild(media);
         gal.appendChild(a);
       });
       m2.appendChild(gal);

@@ -46,6 +46,7 @@ Open `cad/projects.js` on GitHub, click the pencil icon, and edit the block for 
   title: "Adjustable Phone Stand",
   tagline: "A print-ready stand with a hinged, angle-locking arm.",
   category: "Assembly",
+  credit: "Modeled by me following the XYZ course.",   // be upfront about tutorials
   hero: "hero.jpg",
   heroAlt: "Rendered phone stand on a desk",
   viewer: "https://myhub.autodesk360.com/shares/public/SH...?mode=embed",
@@ -61,6 +62,7 @@ Open `cad/projects.js` on GitHub, click the pencil icon, and edit the block for 
 Rules that keep it working:
 - Keep the quotes `"..."` and the comma at the end of each line.
 - For anything you don't have, leave `""` (or `[]` for `drawings`) and that part is skipped.
+- `credit` shows under the title in italics. Use it to say whether you designed the project or built it from a course or instructions.
 - To start a new paragraph in `problem` or `approach`, put `\n\n` in the text.
 
 ### 5. Preview, then publish
