@@ -25,7 +25,23 @@
       alt: p.heroAlt || p.title || "Project render",
       loading: "lazy"
     });
-    hero.onerror = function () { hero.onerror = null; hero.src = "images/placeholder.svg"; };
+    // No render yet: show the first Fusion screenshot as the main image instead
+    // (and drop the duplicate "Inside Fusion" block), else the placeholder.
+    var firstShot = (p.screenshots || [])[0];
+    hero.onerror = function () {
+      if (firstShot && hero.getAttribute("data-fallback") !== "shot") {
+        hero.setAttribute("data-fallback", "shot");
+        hero.classList.add("is-shot");
+        hero.alt = (p.title || "") + " open in Autodesk Fusion";
+        hero.src = src(firstShot);
+        var dup = art.querySelector(".shot");
+        if (dup) dup.remove();
+      } else {
+        hero.onerror = null;
+        hero.classList.remove("is-shot");
+        hero.src = "images/placeholder.svg";
+      }
+    };
     art.appendChild(hero);
 
     var body = el("div", { className: "body" });

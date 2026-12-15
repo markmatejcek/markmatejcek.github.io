@@ -22,7 +22,7 @@
 
 window.PROJECTS = [
   {
-    show: false,
+    show: true,
     folder: "projects/project-1",
     title: "Pencil Sharpener",
     tagline: "A working desktop pencil sharpener: a multi-part assembly with several moving components.",
@@ -42,7 +42,7 @@ window.PROJECTS = [
   },
 
   {
-    show: false,
+    show: true,
     folder: "projects/project-2",
     title: "V6 Engine",
     tagline: "A multi-part V6 car engine assembly with moving internals.",
@@ -62,7 +62,7 @@ window.PROJECTS = [
   },
 
   {
-    show: false,
+    show: true,
     folder: "projects/project-3",
     title: "C Clamp",
     tagline: "A working C clamp: frame, threaded screw, T-handle and swivel pad.",
@@ -82,7 +82,7 @@ window.PROJECTS = [
   },
 
   {
-    show: false,
+    show: true,
     folder: "projects/project-4",
     title: "Robotic Gripper",
     tagline: "A mechanical gripper whose linked jaws open and close together.",
@@ -102,7 +102,7 @@ window.PROJECTS = [
   },
 
   {
-    show: false,
+    show: true,
     folder: "projects/project-5",
     title: "Miter Saw Stand",
     tagline: "A folding miter saw stand with sliding extension arms, workpiece supports and stops.",
@@ -142,7 +142,7 @@ window.PROJECTS = [
   },
 
   {
-    show: false,
+    show: true,
     folder: "projects/project-7",
     title: "Three-Jaw Puller",
     tagline: "A three-jaw puller: turning the forcing screw draws the linked jaws in to pull a bearing or gear off a shaft.",
