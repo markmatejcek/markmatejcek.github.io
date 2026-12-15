@@ -134,6 +134,7 @@ window.PROJECTS = [
     viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf551e0a765d564cc8?mode=embed",
     turntable: "",
     drawings: [],
+    screenshots: ["fusion-1.jpg"],
     problem:  "A universal joint passes rotation from one shaft to another when the two shafts meet at an angle. It is a classic mechanism, and it only works if the yokes and the center cross are aligned so everything turns together.",
     approach: "I modeled the two yokes, the center cross and the shafts as separate components, then connected them with joints so that turning one shaft drives the other through the cross, even with the shafts set at an angle.\n\nIn this tutorial I learned about checking for interference between parts and grounding components so the assembly moves correctly.",
     tools:    ["Components", "Revolute joints", "Grounding components", "Interference check", "Assemblies"],
