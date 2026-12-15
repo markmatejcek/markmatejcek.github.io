@@ -34,6 +34,7 @@ window.PROJECTS = [
     viewer: "https://gmail5243234.autodesk360.com/shares/public/SH90d2dQT28d5b6028119bb0f91e667aee80?mode=embed",
     turntable: "",
     drawings: [],
+    screenshots: ["fusion-1.jpg"],
     problem:  "A pencil sharpener packs a lot into a small housing: the mechanism inside has to fit together and move correctly, and the shell around it has to be hollowed and shaped to hold everything.",
     approach: "This was an extensive project: a 10-part tutorial series that took me about 15 hours to complete. I built it from many components connected with several different types of joints, and I used extrude in new ways, using cut operations to remove material and shape the parts.",
     tools:    ["Components", "Multiple joint types", "Extrude & cut", "Assemblies"],

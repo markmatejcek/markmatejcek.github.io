@@ -62,6 +62,7 @@ Open `cad/projects.js` on GitHub, click the pencil icon, and edit the block for 
 
 Rules that keep it working:
 - Keep the quotes `"..."` and the comma at the end of each line.
+- `screenshots`: optional list of full-window Fusion screenshots (e.g. `["fusion-1.jpg"]`), shown large under "Inside Fusion".
 - For anything you don't have, leave `""` (or `[]` for `drawings`) and that part is skipped.
 - `credit` shows under the title in italics; add `creditUrl` to link the tutorial. Use it to say whether you designed the project or built it from a course or instructions.
 - To start a new paragraph in `problem` or `approach`, put `\n\n` in the text.
