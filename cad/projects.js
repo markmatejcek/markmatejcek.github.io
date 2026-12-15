@@ -94,6 +94,7 @@ window.PROJECTS = [
     viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf76397a527cda78c5?mode=embed",
     turntable: "turntable.mp4",
     drawings: [],
+    screenshots: ["fusion-1.jpg"],
     problem:  "A gripper only works if its linkages move exactly as intended: both jaws have to close together and stay aligned.",
     approach: "I modeled each link and jaw as its own component, connected them with joints so one input drives the whole mechanism, and checked the motion through its full range.\n\nIn this tutorial I learned how to create a motion study to animate the mechanism, and how to set motion limits so the jaws stop at fully open and fully closed.",
     tools:    ["Components", "Revolute & slider joints", "Motion links", "Joint motion limits", "Motion study"],
