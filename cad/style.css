@@ -53,6 +53,7 @@ h2 { font-size: 0.95rem; letter-spacing: 0.14em; text-transform: uppercase; colo
 /* Project cards */
 .project { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 36px; }
 .project .heroimg { aspect-ratio: 16 / 10; width: 100%; object-fit: cover; background: var(--accent-soft); }
+.project .heroimg.is-shot { aspect-ratio: auto; height: auto; object-fit: contain; background: #fff; }
 .project .body { padding: 28px 32px 32px; }
 .project .cat { display: inline-block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); background: var(--accent-soft); padding: 3px 10px; border-radius: 999px; }
 .project h3 { font-size: 1.55rem; margin: 10px 0 4px; }
