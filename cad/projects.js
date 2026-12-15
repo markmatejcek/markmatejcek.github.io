@@ -72,8 +72,8 @@ window.PROJECTS = [
     turntable: "",
     drawings: [],
     problem:  "A clamp is simple to look at, but every part has to fit and move together: the screw has to thread through the frame, the handle has to turn it, and the pad has to swivel at the tip.",
-    approach: "I modeled the frame, screw, T-handle and swivel pad as separate components, added the threads, and connected the parts with joints so turning the handle drives the screw.\n\n[Add detail: what was tricky, how long it took, what you learned.]",
-    tools:    ["Components", "Threads", "Revolute & cylindrical joints", "Assemblies"],
+    approach: "I modeled the frame, screw, T-handle and swivel pad as separate components, added the threads, and connected the parts with joints so turning the handle drives the screw. It took me about an hour to model.\n\nAlong the way I learned the difference between modeled threads and cosmetic threads in Fusion, and when to use a revolute joint versus a cylindrical joint.",
+    tools:    ["Components", "Threads (modeled vs. cosmetic)", "Revolute & cylindrical joints", "Assemblies"],
     customerValue: "Even everyday tools are assemblies of parts that must fit and move together, and Fusion lets a team check that before anything is made."
   },
 
