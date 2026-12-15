@@ -54,6 +54,7 @@ window.PROJECTS = [
     viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf33e645d041a634b0?mode=embed",
     turntable: "turntable.mp4",
     drawings: [],
+    screenshots: ["fusion-1.jpg"],
     problem:  "An engine is one of the hardest things to model: dozens of parts have to fit together and move in time with each other, from the crankshaft and pistons to the heads, intake and covers.",
     approach: "I built the engine part by part and organized it into components, then connected the moving parts with joints so the crankshaft drives the pistons.\n\nThe hardest part was getting the engine to move: conflicting joints locked the mechanism, and troubleshooting them one by one taught me how Fusion's joints really work together.",
     tools:    ["Components & joints", "Motion links", "Render workspace"],
