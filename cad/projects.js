@@ -154,6 +154,7 @@ window.PROJECTS = [
     viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cfc686db83cf033755?mode=embed",
     turntable: "",
     drawings: [],
+    screenshots: ["fusion-1.jpg"],
     problem:  "A puller has to grip a part from three sides at once and pull it straight off a shaft, so the jaws, links and forcing screw all have to move together.",
     approach: "I modeled the forcing screw, T-handle, center body, links and three jaws as separate components and connected them with joints, so the whole tool moves as one mechanism.\n\nIn this tutorial I learned about joints and how to set motion limits so each part only moves as far as it should.",
     tools:    ["Components", "Revolute joints", "Joint motion limits", "Threads", "Motion links"],
