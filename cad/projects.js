@@ -61,19 +61,20 @@ window.PROJECTS = [
   {
     show: false,
     folder: "projects/project-3",
-    title: "Sunscreen Bottle, Two Ways",
-    tagline: "The same consumer product modeled twice: once with solid modeling, once with surfaces.",
-    category: "Surface vs. solid",
-    credit: "Modeled by me following [course name].",
+    title: "C Clamp",
+    tagline: "A working C clamp: frame, threaded screw, T-handle and swivel pad.",
+    category: "Mechanism",
+    credit: "Modeled by me following a YouTube tutorial.",
+    creditUrl: "https://www.youtube.com/watch?v=7UfIEh2Gj3M",
     hero: "hero.jpg",
-    heroAlt: "Two renders of the sunscreen bottle side by side, solid version and surface version",
-    viewer: "",
+    heroAlt: "Rendered C clamp with its screw, T-handle and swivel pad",
+    viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf09d29437ecfd2e0e?mode=embed",
     turntable: "",
     drawings: [],
-    problem:  "Consumer products like bottles have flowing shapes, grip features and tight curves that are hard to get right with simple extrudes. I wanted to understand when solid modeling is enough and when surfacing is the better tool.",
-    approach: "I modeled the bottle first with solid modeling tools, then rebuilt it using surface modeling, and compared the two results: how much control each gave me over the shape, and how easy each was to change.\n\n[Add what you found: which method was faster, which gave the better shape.]",
-    tools:    ["Solid modeling", "Surface modeling (loft, patch, trim, stitch)", "Thicken", "Render workspace"],
-    customerValue: "Fusion covers both mechanical and styled consumer products, and knowing when to use solids or surfaces is how teams get to a good shape faster."
+    problem:  "A clamp is simple to look at, but every part has to fit and move together: the screw has to thread through the frame, the handle has to turn it, and the pad has to swivel at the tip.",
+    approach: "I modeled the frame, screw, T-handle and swivel pad as separate components, added the threads, and connected the parts with joints so turning the handle drives the screw.\n\n[Add detail: what was tricky, how long it took, what you learned.]",
+    tools:    ["Components", "Threads", "Revolute & cylindrical joints", "Assemblies"],
+    customerValue: "Even everyday tools are assemblies of parts that must fit and move together, and Fusion lets a team check that before anything is made."
   },
 
   {
