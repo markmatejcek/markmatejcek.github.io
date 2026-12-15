@@ -80,6 +80,20 @@
       body.appendChild(m);
     }
 
+    // Screenshots of the design open in Fusion (browser tree and timeline)
+    (p.screenshots || []).forEach(function (f, i) {
+      var url = src(f);
+      var sm = el("div", { className: "media shot" });
+      sm.appendChild(el("h4", {}, i ? "Inside Fusion (" + (i + 1) + ")" : "Inside Fusion"));
+      var sa = el("a", { href: url, target: "_blank", rel: "noopener", title: "Open full size" });
+      var simg = el("img", { src: url, alt: (p.title || "") + " open in Autodesk Fusion, showing the browser tree and design timeline", loading: "lazy" });
+      simg.onerror = function () { sm.remove(); };
+      sa.appendChild(simg);
+      sm.appendChild(sa);
+      sm.appendChild(el("p", { className: "shot-note" }, "The component tree on the left and the timeline along the bottom show how the model was built. Click to open full size."));
+      body.appendChild(sm);
+    });
+
     // Turntable and drawings
     var extras = [];
     if (p.turntable) extras.push({ file: p.turntable, label: "Turntable" });
