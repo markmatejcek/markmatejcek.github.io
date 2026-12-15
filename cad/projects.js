@@ -24,19 +24,20 @@ window.PROJECTS = [
   {
     show: false,
     folder: "projects/project-1",
-    title: "Precision Cutter",
-    tagline: "A benchtop cut-off saw driven by a ball screw on linear rails, built as a full assembly with drawings.",
+    title: "Pencil Sharpener",
+    tagline: "A working desktop pencil sharpener: a multi-part assembly with several moving components.",
     category: "Mechanical assembly",
-    credit: "Modeled by me as the final project of the Udemy course Fusion: Start To Finish (2026 Edition).",
+    credit: "Modeled by me following a 10-part YouTube tutorial series.",
+    creditUrl: "https://www.youtube.com/watch?v=ZBRiefMZTgQ&list=PLmA_xUT-8UlIywQR5Sy-GhOD4vCXJt2wm",
     hero: "hero.jpg",
-    heroAlt: "Rendered precision cutter assembly with diamond cut-off wheel, motor and linear rail",
-    viewer: "",
+    heroAlt: "Rendered pencil sharpener with a clear upper housing showing the mechanism inside",
+    viewer: "https://gmail5243234.autodesk360.com/shares/public/SH90d2dQT28d5b6028119bb0f91e667aee80?mode=embed",
     turntable: "",
-    drawings: ["drawing-1.png"],
-    problem:  "Build a precision cutting machine that moves a diamond cut-off wheel smoothly and accurately across a workpiece. Like most real machines, it is mostly purchased parts: a ball screw, bearing supports, a linear rail, a motor and standard fasteners, combined with custom frame parts.",
-    approach: "I modeled the custom frame and brackets, then brought in supplier models for the SFU1605 ball screw, BK-12 and BF-12 end supports, the SBR16 rail, leveling mounts and McMaster-Carr fasteners. I assembled them with joints so the carriage travels along the rail, then produced an assembly drawing of the finished machine.\n\n[Add one detail you're proud of, or one thing that was hard and how you solved it.]",
-    tools:    ["Components & joints", "Supplier / McMaster-Carr parts", "Ball screw & linear rail assembly", "Drawing workspace", "Render workspace"],
-    customerValue: "Real products are mostly purchased parts. Fusion brings supplier models, custom parts and drawings into one assembly, so a team designs around real off-the-shelf components."
+    drawings: [],
+    problem:  "A pencil sharpener packs a lot into a small housing: the mechanism inside has to fit together and move correctly, and the shell around it has to be hollowed and shaped to hold everything.",
+    approach: "This was an extensive project: a 10-part tutorial series that took me about 15 hours to complete. I built it from many components connected with several different types of joints, and I used extrude in new ways, using cut operations to remove material and shape the parts.",
+    tools:    ["Components", "Multiple joint types", "Extrude & cut", "Assemblies"],
+    customerValue: "Even a small consumer product is a full assembly of parts that must fit and move together, and Fusion lets a team build and check all of it in one model."
   },
 
   {
