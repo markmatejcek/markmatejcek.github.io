@@ -85,14 +85,15 @@ window.PROJECTS = [
     tagline: "A mechanical gripper whose linked jaws open and close together.",
     category: "Mechanism",
     credit: "Modeled by me following the Fusion 360 Mastery YouTube series.",
+    creditUrl: "https://www.youtube.com/watch?v=gyNBQUTyX0w",
     hero: "hero.jpg",
     heroAlt: "Rendered robotic gripper with its jaws open",
     viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf76397a527cda78c5?mode=embed",
     turntable: "turntable.mp4",
     drawings: [],
     problem:  "A gripper only works if its linkages move exactly as intended: both jaws have to close together and stay aligned.",
-    approach: "I modeled each link and jaw as its own component, connected them with joints so one input drives the whole mechanism, and checked the motion through its full range.\n\n[Add detail: how the gripper is driven, any rendering you did.]",
-    tools:    ["Components", "Revolute & slider joints", "Motion links", "Render workspace"],
+    approach: "I modeled each link and jaw as its own component, connected them with joints so one input drives the whole mechanism, and checked the motion through its full range.\n\nIn this tutorial I learned how to create a motion study to animate the mechanism, and how to set motion limits so the jaws stop at fully open and fully closed.",
+    tools:    ["Components", "Revolute & slider joints", "Motion links", "Joint motion limits", "Motion study"],
     customerValue: "A team can test how a mechanism moves digitally before building it, which saves prototype cycles."
   },
 
