@@ -32,7 +32,14 @@
     if (p.category) body.appendChild(el("span", { className: "cat" }, p.category));
     body.appendChild(el("h3", {}, p.title || "Untitled project"));
     if (p.tagline) body.appendChild(el("p", { className: "tagline" }, p.tagline));
-    if (p.credit) body.appendChild(el("p", { className: "credit" }, p.credit));
+    if (p.credit) {
+      var cr = el("p", { className: "credit" }, p.credit);
+      if (p.creditUrl && /^https:\/\//.test(p.creditUrl)) {
+        cr.appendChild(document.createTextNode(" "));
+        cr.appendChild(el("a", { href: p.creditUrl, target: "_blank", rel: "noopener" }, p.creditLinkText || "Watch the tutorial"));
+      }
+      body.appendChild(cr);
+    }
 
     if (p.customerValue) {
       var v = el("div", { className: "value" });
