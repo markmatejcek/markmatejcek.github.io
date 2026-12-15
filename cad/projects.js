@@ -121,16 +121,17 @@ window.PROJECTS = [
     title: "Universal Joint",
     tagline: "A universal joint that transmits rotation between two shafts set at an angle.",
     category: "Mechanism",
-    credit: "[My own design, or built following a course? Say which.]",
+    credit: "Modeled by me following a YouTube tutorial.",
+    creditUrl: "https://www.youtube.com/watch?v=Ov396tnDy4M",
     hero: "hero.jpg",
     heroAlt: "Rendered universal joint",
     viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf551e0a765d564cc8?mode=embed",
     turntable: "",
     drawings: [],
-    problem:  "[What were you designing, and why?]",
-    approach: "[How did you build it in Fusion?]",
-    tools:    ["Components", "Joints"],
-    customerValue: "[One line on what this shows a customer.]"
+    problem:  "A universal joint passes rotation from one shaft to another when the two shafts meet at an angle. It is a classic mechanism, and it only works if the yokes and the center cross are aligned so everything turns together.",
+    approach: "I modeled the two yokes, the center cross and the shafts as separate components, then connected them with joints so that turning one shaft drives the other through the cross, even with the shafts set at an angle.",
+    tools:    ["Components", "Revolute joints", "Assemblies"],
+    customerValue: "Fusion lets a team test how a mechanism moves before anything is machined, which catches fit and motion problems early."
   },
 
   {
