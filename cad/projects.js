@@ -114,6 +114,7 @@ window.PROJECTS = [
     viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf5bd92f4f7e87487b?mode=embed",
     turntable: "",
     drawings: [],
+    screenshots: ["fusion-1.jpg"],
     problem:  "A miter saw stand has to support long workpieces, adjust to different lengths, and fold for transport, which means many sliding and pivoting parts in one product.",
     approach: "I built the stand as a set of sub-assemblies (the main stand, the slider arm, the roller pin, the workpiece support and the work stop) and brought them together into the full product, using joints for the parts that slide and pivot.\n\nThe tutorial was a 9-part series that took me about 30 hours, and I learned a lot about joints and assemblies along the way.",
     tools:    ["Sub-assemblies", "Components & joints", "Slider joints", "Render workspace"],
