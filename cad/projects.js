@@ -85,6 +85,7 @@ window.PROJECTS = [
     tagline: "A mechanical gripper whose linked jaws open and close together.",
     category: "Mechanism",
     credit: "Modeled by me following the Fusion 360 Mastery YouTube series.",
+    creditUrl: "https://www.youtube.com/watch?v=gyNBQUTyX0w",
     hero: "hero.jpg",
     heroAlt: "Rendered robotic gripper with its jaws open",
     viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf76397a527cda78c5?mode=embed",
