@@ -102,7 +102,7 @@ window.PROJECTS = [
     title: "Miter Saw Stand",
     tagline: "A folding miter saw stand with sliding extension arms, workpiece supports and stops.",
     category: "Product assembly",
-    credit: "I did not design this stand. I modeled it by following a YouTube tutorial to practice assembly modeling.",
+    credit: "I did not design this stand. I modeled it by following a 9-part YouTube tutorial series to practice assembly modeling.",
     creditUrl: "https://www.youtube.com/watch?v=OQzhOzoDCd0",
     hero: "hero.jpg",
     heroAlt: "Rendered miter saw stand with extension arms",
@@ -110,7 +110,7 @@ window.PROJECTS = [
     turntable: "",
     drawings: [],
     problem:  "A miter saw stand has to support long workpieces, adjust to different lengths, and fold for transport, which means many sliding and pivoting parts in one product.",
-    approach: "I built the stand as a set of sub-assemblies (the main stand, the slider arm, the roller pin, the workpiece support and the work stop) and brought them together into the full product, using joints for the parts that slide and pivot.\n\nIt took me about 30 hours, and I learned a lot about joints and assemblies along the way.",
+    approach: "I built the stand as a set of sub-assemblies (the main stand, the slider arm, the roller pin, the workpiece support and the work stop) and brought them together into the full product, using joints for the parts that slide and pivot.\n\nThe tutorial was a 9-part series that took me about 30 hours, and I learned a lot about joints and assemblies along the way.",
     tools:    ["Sub-assemblies", "Components & joints", "Slider joints", "Render workspace"],
     customerValue: "Breaking a product into sub-assemblies is how real teams split up work and reuse designs, and Fusion keeps those pieces linked in one place."
   },
