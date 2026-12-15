@@ -84,7 +84,7 @@ window.PROJECTS = [
     credit: "Modeled by me following the Fusion 360 Mastery YouTube series.",
     hero: "hero.jpg",
     heroAlt: "Rendered robotic gripper with its jaws open",
-    viewer: "",
+    viewer: "https://gmail5243234.autodesk360.com/shares/public/SH0b002QT4f665d759cf76397a527cda78c5?mode=embed",
     turntable: "turntable.mp4",
     drawings: [],
     problem:  "A gripper only works if its linkages move exactly as intended: both jaws have to close together and stay aligned.",
