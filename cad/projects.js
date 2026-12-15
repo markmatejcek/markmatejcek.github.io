@@ -122,7 +122,7 @@ window.PROJECTS = [
   },
 
   {
-    show: false,
+    show: true,
     folder: "projects/project-6",
     title: "Universal Joint",
     tagline: "A universal joint that transmits rotation between two shafts set at an angle.",
